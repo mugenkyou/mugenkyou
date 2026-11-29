@@ -1,42 +1,42 @@
 {
   "username": "mugenkyou",
-  "fetched_at": "2026-11-22T03:50:55Z",
-  "total_bytes": 25562482,
+  "fetched_at": "2026-11-29T04:21:57Z",
+  "total_bytes": 25647869,
   "languages": [
     {
       "name": "Python",
       "bytes": 20628054,
-      "percentage": 80.7,
+      "percentage": 80.43,
       "color": "#3572A5"
     },
     {
       "name": "TypeScript",
-      "bytes": 2192436,
-      "percentage": 8.58,
+      "bytes": 2273963,
+      "percentage": 8.87,
       "color": "#8A2BE2"
     },
     {
       "name": "HTML",
       "bytes": 891169,
-      "percentage": 3.49,
+      "percentage": 3.47,
       "color": "#e34c26"
     },
     {
       "name": "JavaScript",
-      "bytes": 778618,
-      "percentage": 3.05,
+      "bytes": 779083,
+      "percentage": 3.04,
       "color": "#f1e05a"
     },
     {
       "name": "CSS",
-      "bytes": 589681,
+      "bytes": 593076,
       "percentage": 2.31,
       "color": "#563d7c"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 482524,
-      "percentage": 1.89,
+      "percentage": 1.88,
       "color": "#E4405F"
     }
   ]
