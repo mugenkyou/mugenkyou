@@ -12,42 +12,42 @@
       <rect width="370" height="8" rx="4"/>
     </clipPath>
     <g clip-path="url(#bar-clip)">
-      <rect x="0.00" y="0" width="297.59" height="8" fill="#3572A5"/>
-      <rect x="297.59" y="0" width="32.82" height="8" fill="#8A2BE2"/>
-      <rect x="330.41" y="0" width="12.84" height="8" fill="#e34c26"/>
-      <rect x="343.25" y="0" width="11.25" height="8" fill="#f1e05a"/>
-      <rect x="354.50" y="0" width="8.55" height="8" fill="#563d7c"/>
-      <rect x="363.04" y="0" width="6.96" height="8" fill="#E4405F"/>
+      <rect x="0.00" y="0" width="293.00" height="8" fill="#3572A5"/>
+      <rect x="293.00" y="0" width="33.00" height="8" fill="#8A2BE2"/>
+      <rect x="326.01" y="0" width="16.32" height="8" fill="#e34c26"/>
+      <rect x="342.32" y="0" width="12.14" height="8" fill="#f1e05a"/>
+      <rect x="354.46" y="0" width="8.66" height="8" fill="#563d7c"/>
+      <rect x="363.12" y="0" width="6.85" height="8" fill="#E4405F"/>
     </g>
   </g>
   <g transform="translate(25, 82)">
     <circle cx="5" cy="6" r="5" fill="#3572A5"/>
     <text x="16" y="10" class="lang-name">Python</text>
-    <text x="150" y="10" class="lang-pct" text-anchor="end">80.43%</text>
+    <text x="150" y="10" class="lang-pct" text-anchor="end">79.19%</text>
   </g>
   <g transform="translate(215, 82)">
     <circle cx="5" cy="6" r="5" fill="#8A2BE2"/>
     <text x="16" y="10" class="lang-name">TypeScript</text>
-    <text x="150" y="10" class="lang-pct" text-anchor="end">8.87%</text>
+    <text x="150" y="10" class="lang-pct" text-anchor="end">8.92%</text>
   </g>
   <g transform="translate(25, 110)">
     <circle cx="5" cy="6" r="5" fill="#e34c26"/>
     <text x="16" y="10" class="lang-name">HTML</text>
-    <text x="150" y="10" class="lang-pct" text-anchor="end">3.47%</text>
+    <text x="150" y="10" class="lang-pct" text-anchor="end">4.41%</text>
   </g>
   <g transform="translate(215, 110)">
     <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
     <text x="16" y="10" class="lang-name">JavaScript</text>
-    <text x="150" y="10" class="lang-pct" text-anchor="end">3.04%</text>
+    <text x="150" y="10" class="lang-pct" text-anchor="end">3.28%</text>
   </g>
   <g transform="translate(25, 138)">
     <circle cx="5" cy="6" r="5" fill="#563d7c"/>
     <text x="16" y="10" class="lang-name">CSS</text>
-    <text x="150" y="10" class="lang-pct" text-anchor="end">2.31%</text>
+    <text x="150" y="10" class="lang-pct" text-anchor="end">2.34%</text>
   </g>
   <g transform="translate(215, 138)">
     <circle cx="5" cy="6" r="5" fill="#E4405F"/>
     <text x="16" y="10" class="lang-name">Jupyter Notebook</text>
-    <text x="150" y="10" class="lang-pct" text-anchor="end">1.88%</text>
+    <text x="150" y="10" class="lang-pct" text-anchor="end">1.85%</text>
   </g>
 </svg>
