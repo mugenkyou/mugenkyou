@@ -1,17 +1,17 @@
 {
   "username": "mugenkyou",
-  "generated_at": "2026-12-19T12:15:40Z",
+  "generated_at": "2026-12-20T12:23:48Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 1873,
-  "active_days": 212,
-  "avg_per_active_day": 8.8,
+  "total_contributions": 1914,
+  "active_days": 210,
+  "avg_per_active_day": 9.1,
   "current_streak": {
-    "length": 44,
+    "length": 45,
     "start": "2026-11-06",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "longest_streak": {
     "length": 69,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 81
+      "total": 46
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 475
+      "total": 551
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": 23,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1909,7 +1874,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 10,
+      "count": 4,
       "level": 1
     },
     {
@@ -1929,8 +1894,13 @@
     },
     {
       "date": "2026-12-19",
-      "count": 22,
-      "level": 1
+      "count": 27,
+      "level": 2
+    },
+    {
+      "date": "2026-12-20",
+      "count": 77,
+      "level": 3
     }
   ]
 }
